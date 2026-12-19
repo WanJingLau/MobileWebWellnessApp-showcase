@@ -1,4 +1,4 @@
-# Wellness App
+# Wellness Mobile and Web Application
 
 An Android app for logging exercise, earning activity points, and sharing updates with sports communities. A companion web dashboard lets administrators publish health tips and moderate community posts.
 
