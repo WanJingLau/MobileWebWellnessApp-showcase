@@ -84,3 +84,6 @@ flowchart TD
 
 [Read the final report (PDF)](https://drive.google.com/file/d/1BULQx4gsDo05bWZz-KrX4XdtcerfGc-Q/view?usp=sharing) 
 
+---
+
+Showcase text and flowcharts © 2026 Lau Wan Jing. All rights reserved.
